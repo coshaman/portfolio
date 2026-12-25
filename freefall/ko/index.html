@@ -1,6 +1,6 @@
 <!doctype html>
-<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FREEFALL | 1인칭 옥상 파쿠르 게임과 3D 자유낙하</title>
-<meta name="description" content="설치 없이 PC 브라우저에서 즐기는 무료 3D 파쿠르 게임. 유리 지붕을 미끄러져 경찰의 추격을 피하고, 1,200m 상공에서 낙하산 착륙에 도전하세요.">
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>경찰한테 쫓기는 1인칭 파쿠르 게임 | FREEFALL</title>
+<meta name="description" content="옥상에서 경찰을 피해 달리고, 맨홀로 숨어들고, 경찰차를 타고 도망가는 무료 3D 웹게임. 설치 없이 PC에서 도주 미션 21개와 1,200m 자유낙하에 도전하세요.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#071c30">
 <link rel="canonical" href="https://www.coshaman.com/freefall/ko/">
@@ -11,18 +11,18 @@
 <link rel="alternate" hreflang="es" href="https://www.coshaman.com/freefall/es/">
 <link rel="alternate" hreflang="pt" href="https://www.coshaman.com/freefall/pt/">
 <link rel="alternate" hreflang="fr" href="https://www.coshaman.com/freefall/fr/">
-<meta property="og:title" content="FREEFALL | 1인칭 옥상 파쿠르 게임과 3D 자유낙하">
+<meta property="og:title" content="경찰한테 쫓기는 1인칭 파쿠르 게임 | FREEFALL">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="FREEFALL">
 <meta property="og:url" content="https://www.coshaman.com/freefall/ko/">
-<meta property="og:description" content="설치 없이 PC 브라우저에서 즐기는 무료 3D 파쿠르 게임. 유리 지붕을 미끄러져 경찰의 추격을 피하고, 1,200m 상공에서 낙하산 착륙에 도전하세요.">
+<meta property="og:description" content="옥상에서 경찰을 피해 달리고, 맨홀로 숨어들고, 경찰차를 타고 도망가는 무료 3D 웹게임. 설치 없이 PC에서 도주 미션 21개와 1,200m 자유낙하에 도전하세요.">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:image" content="https://www.coshaman.com/freefall/preview.jpg">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="720">
 <meta property="og:image:alt" content="유리 옥상 위 낙하산 장비와 다음 목표를 가리키는 화살표">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"FREEFALL","description":"설치 없이 PC 브라우저에서 즐기는 무료 3D 파쿠르 게임. 유리 지붕을 미끄러져 경찰의 추격을 피하고, 1,200m 상공에서 낙하산 착륙에 도전하세요.","url":"https://www.coshaman.com/freefall/ko/","image":"https://www.coshaman.com/freefall/preview.jpg","inLanguage":"ko","gamePlatform":"Web browser","applicationCategory":"GameApplication","operatingSystem":"Desktop browser with WebGL 2","playMode":"https://schema.org/SinglePlayer","screenshot":"https://www.coshaman.com/freefall/preview.jpg","isAccessibleForFree":true,"genre":["Parkour","Skydiving","Action"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"FREEFALL","description":"옥상에서 경찰을 피해 달리고, 맨홀로 숨어들고, 경찰차를 타고 도망가는 무료 3D 웹게임. 설치 없이 PC에서 도주 미션 21개와 1,200m 자유낙하에 도전하세요.","url":"https://www.coshaman.com/freefall/ko/","image":"https://www.coshaman.com/freefall/preview.jpg","inLanguage":"ko","gamePlatform":"Web browser","applicationCategory":"GameApplication","operatingSystem":"Desktop browser with WebGL 2","playMode":"https://schema.org/SinglePlayer","screenshot":"https://www.coshaman.com/freefall/preview.jpg","isAccessibleForFree":true,"genre":["Parkour","Skydiving","Action"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50'%3E%3Crect width='50' height='50' rx='10' fill='%23071c30'/%3E%3Cpath transform='translate(4 8)' fill='%23dcff41' d='M0 0l21 10L42 0l-5 10L21 18 5 10ZM5 17l16 8 16-8-5 10-11 6-11-6Z'/%3E%3C/svg%3E">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#234159;color:white;font:600 16px "Malgun Gothic",sans-serif;overflow:hidden;user-select:none}
@@ -156,7 +156,8 @@ button:focus-visible,a:focus-visible{outline:3px solid #e7ff8a;outline-offset:3p
 }
 body:not(.menu) :is(#language,#guide,#subtitle){display:none}
 .menu header{z-index:5}
-#subtitle{color:#e3f2ff;font-size:clamp(14px,1.35vw,22px);margin:0 0 20px;text-shadow:0 2px 6px #071c30}
+#guide article a{display:block;color:#dcff41;margin-top:16px}
+#subtitle{display:block;letter-spacing:0;font:600 16px/1.4 "Malgun Gothic",sans-serif;transform:scaleY(.855);transform-origin:left top;word-break:keep-all;color:#e3f2ff;font-size:clamp(14px,1.35vw,22px);margin:18px 0 0;text-shadow:0 2px 6px #071c30}
 header summary{display:block;cursor:pointer;color:white;background:#071c3099;border:1px solid #ffffff55;border-radius:8px;font-size:14px;padding:11px 14px}
 summary::-webkit-details-marker{display:none}
 header details[open] summary,header summary:hover,header nav a:hover{color:#dcff41;background:#071c30}
@@ -172,7 +173,7 @@ body.menu #guide p:last-of-type{margin-top:16px;color:#e1ff87}
 .menu main{max-width:91vw}
 .menu :is(#choices,#weather,#prefs,#settings,#actions){flex-wrap:wrap}
 @media(max-width:950px),(max-height:680px){
- #subtitle{font-size:14px;margin:0 0 12px}
+ #subtitle{font-size:14px;margin:12px 0 0}
  .menu header{top:3%;gap:6px}
  header summary{padding:8px;font-size:12px}
  .menu :is(#choices,#weather,#prefs) button{font-size:12px;padding:7px}
@@ -191,11 +192,11 @@ body.menu #guide p:last-of-type{margin-top:16px;color:#e1ff87}
 <canvas aria-label="FREEFALL 3D 게임"></canvas><div id="shade"></div><div id="ui">
 <header><div class="logo"><svg width="42" height="34" viewBox="0 0 42 34" fill="#dcff41"><path d="M0 0l21 10L42 0l-5 10-16 8L5 10zm8 16 13 6 13-6-13 18z"/></svg>FREEFALL</div>
 <details id="guide"><summary>플레이 가이드</summary><article>
-<h2>1인칭 옥상 파쿠르와 자유낙하</h2>
+<h2>경찰 추격전과 옥상 파쿠르, 1,200m 자유낙하</h2>
 <h3>옥상 추격전에서 살아남는 법</h3><p>건물 끝까지 Shift로 질주한 뒤 Space로 다음 옥상에 뛰어드세요. 경사진 유리 지붕에서는 F로 슬라이드해 속도를 올릴 수 있습니다. 파이프 앞에서 E를 길게 누르고 W로 오르면 다시 높은 곳으로 돌아갈 수 있어요.</p>
 <h3>혼자 연습하거나 경찰을 피해 도주하기</h3><p>자유 파쿠르에서 추격자를 끄고 점프 거리를 익혀 보세요. 스토리의 21개 목표는 고층 옥상, 순찰차 운전, 하수도 은신으로 이어집니다. 맨홀과 차량 옆에서는 Q, 붙잡혔을 때는 Space를 누르세요.</p>
 <h3>1,200m 낙하산 착륙 챌린지</h3><p>링 코스에서 아홉 개의 링을 통과하고 고도 200m 이하에서 E로 낙하산을 펴세요. 자유 비행에서는 G로 패러글라이더, J로 제트팩을 꺼낼 수 있습니다. 스토리에서는 낙하산을 얻은 뒤 B로 펼칩니다.</p>
-<p>키보드와 마우스, WebGL 2가 필요합니다. 진행 기록은 이 브라우저에 저장됩니다. P로 일시정지하고, 파쿠르에서 V로 그래픽 부하를 줄일 수 있습니다.</p><a href="./guide/" style="display:inline-block;color:#dcff41;margin-top:16px">옥상 파쿠르 조작법과 경찰 추격 탈출 공략 ↗</a></article></details>
+<p>키보드와 마우스, WebGL 2가 필요합니다. 진행 기록은 이 브라우저에 저장됩니다. P로 일시정지하고, 파쿠르에서 V로 그래픽 부하를 줄일 수 있습니다.</p><a href="./police-chase/">경찰 도주 게임 모드 고르기 ↗</a><a href="./guide/">옥상 파쿠르 조작법과 경찰 추격 탈출 공략 ↗</a></article></details>
 <details id="language"><summary aria-label="Language · 한국어">◎ KO ▾</summary><nav><a href="../ko/" hreflang="ko" lang="ko" data-language="ko" aria-current="page">한국어</a>
 <a href="../en/" hreflang="en" lang="en" data-language="en">English</a>
 <a href="../ja/" hreflang="ja" lang="ja" data-language="ja">日本語</a>
@@ -203,8 +204,8 @@ body.menu #guide p:last-of-type{margin-top:16px;color:#e1ff87}
 <a href="../pt/" hreflang="pt" lang="pt" data-language="pt">Português</a>
 <a href="../fr/" hreflang="fr" lang="fr" data-language="fr">Français</a></nav></details><span id="weatherNow"></span><button id="sound" aria-label="소리 켜기 또는 끄기" title="소리 켜기 / 끄기 (M)"><svg viewBox="0 0 24 24"><path d="M3 9h4l6-5v16l-6-5H3Z"/><path id="waves" d="M16 8q4 4 0 8m3-11q7 7 0 14"/></svg></button>
 <button id="full" aria-label="전체 화면 전환" title="전체 화면 (G / 파쿠르 외 F)"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button></header>
-<main><small class="lime" id="tag">01 &nbsp; / &nbsp; SKYLINE &nbsp; +1,200 M</small><h1 id="heading">FREEFALL</h1>
-<div id="subtitle">1인칭 옥상 파쿠르와 자유낙하</div><p id="desc"></p><div id="desktopTip">키보드와 마우스가 필요합니다. PC에서 플레이해 주세요.</div>
+<main><small class="lime" id="tag">01 &nbsp; / &nbsp; SKYLINE &nbsp; +1,200 M</small><h1><span id="heading">FREEFALL</span> <span id="subtitle">경찰 추격전과 옥상 파쿠르, 1,200m 자유낙하</span></h1>
+<p id="desc"></p><div id="desktopTip">키보드와 마우스가 필요합니다. PC에서 플레이해 주세요.</div>
 <div id="choices"><button class="selected">01　링 코스</button><button>02　자유 비행 ∞</button><button>자유 파쿠르</button><button>◆　스토리</button><button>튜토리얼</button></div>
 <div id="weather"><button class="selected">☀ 맑음</button><button>☾ 야간</button><button>☂ 비</button><button>❄ 눈</button><button>✧ 심야</button><button>◷ 자동</button></div>
 <div id="settings" aria-label="추격 설정">
@@ -221,4 +222,4 @@ body.menu #guide p:last-of-type{margin-top:16px;color:#e1ff87}
 <path d="M-2 16L0 12L2 16Z" fill="#dcff41"/>
 <g id="dots" fill="#ff492e" stroke="white" stroke-width=".3"></g></svg>
 <span id="warning"></span></div><div id="fps"></div></div>
-<div id="impact"></div><script src="../assets/game-EMVGL6EY.js" defer></script></body></html>
+<div id="impact"></div><script src="../assets/game-OMG2AMND.js" defer></script></body></html>
