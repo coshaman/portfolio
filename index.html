@@ -415,6 +415,14 @@
             </div>
 
             <div class="project-grid" id="project-grid">
+                <div class="project-card" id="freefall-project" data-category="web new">
+                    <img src="/freefall/preview.jpg" class="project-img" alt="FREEFALL 유리 옥상과 낙하산" loading="lazy">
+                    <div class="project-content">
+                        <h4 class="neon-text">FREEFALL</h4>
+                        <p class="project-desc">고층 빌딩을 뛰어넘고 경찰의 추격을 피해 탈출하는 1인칭 3D 파쿠르 게임. 자유낙하와 낙하산 착륙에도 도전해 보세요.</p>
+                        <a href="/freefall/" target="_blank" rel="noopener" class="project-link">FREEFALL 플레이 ↗</a>
+                    </div>
+                </div>
                 
 
             </div>
@@ -584,7 +592,7 @@
 
     function renderProjects() {
         const container = document.getElementById('project-grid');
-        container.innerHTML = '';
+        container.replaceChildren(document.getElementById('freefall-project'));
 
         projectData.forEach(p => {
             const card = document.createElement('div');

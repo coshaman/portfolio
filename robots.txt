@@ -1,2 +1,5 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://www.coshaman.com/sitemap.xml
+Sitemap: https://www.coshaman.com/freefall/sitemap.xml
